@@ -1,0 +1,8 @@
+{
+  "nuevos_posts": [
+    {"title": "Framework de automatización", "body": "Post creado desde pytest + requests", "userId": 1},
+    {"title": "Segundo post de prueba", "body": "Validando POST con otro conjunto de datos", "userId": 7}
+  ],
+  "ids_existentes": [1, 50, 100],
+  "ids_inexistentes": [0, 101, 9999]
+}

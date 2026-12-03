@@ -1,0 +1,6 @@
+caso,nombre,apellido,codigo_postal,productos,error_esperado
+compra_un_producto,Ariana,Acuna,1425,Sauce Labs Backpack,
+compra_dos_productos,Juan,Perez,5000,Sauce Labs Bike Light|Sauce Labs Bolt T-Shirt,
+falta_nombre,,Gomez,1000,Sauce Labs Onesie,First Name is required
+falta_apellido,Lucia,,2000,Sauce Labs Onesie,Last Name is required
+falta_codigo_postal,Lucia,Diaz,,Sauce Labs Onesie,Postal Code is required
