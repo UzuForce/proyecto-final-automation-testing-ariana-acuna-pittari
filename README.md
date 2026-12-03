@@ -1,7 +1,5 @@
 # Proyecto Final – Framework de Automatización de Pruebas
 
-![Pruebas automatizadas](../../actions/workflows/tests.yml/badge.svg)
-
 ## Propósito
 
 Framework de pruebas automatizadas en Python que combina:
