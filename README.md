@@ -30,6 +30,7 @@ Framework de pruebas automatizadas en Python que combina:
 ├── conftest.py                   # Fixtures (driver, login, api) y hook de capturas
 ├── pytest.ini                    # Markers, reporte HTML y configuración de logging
 ├── requirements.txt
+├── run_tests.sh                  # Script para ejecutar las pruebas y abrir el reporte
 ├── datos/                        # Datos de prueba externos
 │   ├── usuarios.json             #   credenciales válidas e inválidas
 │   ├── checkout.csv              #   compradores y productos para el checkout
@@ -99,6 +100,19 @@ pytest -m negativo        # solo escenarios negativos
 pytest tests/ui/test_checkout.py           # un archivo
 pytest -k "login and not invalido"         # filtrar por nombre
 HEADLESS=1 pytest         # sin abrir ventana de Chrome (Windows PowerShell: $env:HEADLESS="1"; pytest)
+```
+
+### Script de ejecución
+
+`run_tests.sh` crea el entorno virtual si no existe, limpia los reportes anteriores, ejecuta las pruebas y abre el reporte HTML al terminar:
+
+```bash
+./run_tests.sh                  # todas las pruebas (UI + API)
+./run_tests.sh ui               # solo UI
+./run_tests.sh api              # solo API
+./run_tests.sh negativo         # solo escenarios negativos
+./run_tests.sh todo --headless  # sin abrir ventana de Chrome
+./run_tests.sh ui -k login      # argumentos extra se pasan a pytest
 ```
 
 Cada test de UI abre su propio navegador, así que las pruebas son independientes: si una falla, las demás se ejecutan igual.
