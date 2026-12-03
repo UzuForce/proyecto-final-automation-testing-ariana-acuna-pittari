@@ -93,14 +93,16 @@ pip install -r requirements.txt
 ## Ejecución
 
 ```bash
-pytest                    # todas las pruebas (UI + API)
-pytest -m api             # solo API
-pytest -m ui              # solo UI
-pytest -m negativo        # solo escenarios negativos
-pytest tests/ui/test_checkout.py           # un archivo
-pytest -k "login and not invalido"         # filtrar por nombre
-HEADLESS=1 pytest         # sin abrir ventana de Chrome (Windows PowerShell: $env:HEADLESS="1"; pytest)
+pytest                              # todas las pruebas (UI + API)
+pytest -m api                       # solo API
+pytest -m ui                        # solo UI
+pytest -m negativo                  # solo escenarios negativos
+pytest tests/ui/test_checkout.py    # un archivo
+pytest -k "login and not invalido"  # filtrar por nombre
+HEADLESS=1 pytest                   # sin abrir ventana de Chrome
 ```
+
+En Windows (PowerShell), el modo headless se activa con `$env:HEADLESS="1"; pytest`.
 
 ### Script de ejecución
 
